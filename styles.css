@@ -144,3 +144,8 @@ body.hs #app,body.hs #side{visibility:hidden}body.hs::after{content:"ScholarEdge
 .gw{background:#d71920;color:#fff;padding:.1rem .6rem;font:700 .8rem system-ui;margin-left:.7rem;white-space:nowrap}
 .inst{border:1px solid var(--bd);padding:1rem 1.3rem;margin:1.2rem 0}.inst.you{border:2px solid var(--ac)}.inst h2{margin-top:0}.yb{background:var(--ac);color:#fff;font:700 .7rem system-ui;padding:.15rem .5rem;vertical-align:middle;text-transform:uppercase;letter-spacing:.06em}.inst li{margin:.45rem 0}
 @supports(padding:max(0px)){.pbar{padding-top:max(.6rem,env(safe-area-inset-top))}.axfoot{padding-bottom:max(.8rem,env(safe-area-inset-bottom))}body.plat main#app{padding-bottom:max(1rem,env(safe-area-inset-bottom))}}
+
+/* working levels */
+.lvg{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem;margin:.6rem 0 1rem}
+.lv{border:1px solid var(--bd);padding:.8rem 1rem;background:var(--card)}.lv.big{border-top:4px solid var(--ac)}.lv b{font:800 2.3rem/1 system-ui;display:block}.lv span{font-weight:600}.lv small{display:block;color:var(--mut);margin-top:.25rem}.lv i{font-style:normal;font-weight:700;margin-left:.4rem}.lv .up{color:var(--fg)}.lv .dn{color:var(--ac)}
+.lvbar{height:.45rem;background:var(--soft);position:relative;margin:.7rem 0 .3rem}.lvbar u{position:absolute;top:-.3rem;width:.35rem;height:1.05rem;background:var(--ac);text-decoration:none;transform:translateX(-50%)}.lvbar s{position:absolute;top:-.15rem;width:2px;height:.75rem;background:var(--fg)}
