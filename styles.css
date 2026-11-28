@@ -138,7 +138,7 @@ body.acer .qc,body.acer .nvp{background:#fff;color:#333;border-color:#ddd}body.a
 /* exam rules, protection and install */
 #wm{display:none;position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.16;background-repeat:repeat}body.prot #wm{display:block}
 body.prot,body.prot *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}body.prot input,body.prot textarea{-webkit-user-select:text;user-select:text}body.prot img{-webkit-user-drag:none;pointer-events:none}
-body.hs #app,body.hs #side{visibility:hidden}body.hs::after{content:"ScholarEdge: content hidden";position:fixed;inset:0;background:#0b0b0c;color:#fff;display:grid;place-items:center;font:700 1.2rem system-ui;z-index:100}
+
 @media print{body.prot *{display:none!important}}
 .gmod{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:90;display:grid;place-items:center;padding:1rem}.gmod>div{background:#fff;color:#111;max-width:34rem;padding:1.5rem 1.7rem;border-top:6px solid #d71920}.gmod h2{margin-top:0;color:#111}.gmod li{margin:.4rem 0}
 .gw{background:#d71920;color:#fff;padding:.1rem .6rem;font:700 .8rem system-ui;margin-left:.7rem;white-space:nowrap}
@@ -149,3 +149,10 @@ body.hs #app,body.hs #side{visibility:hidden}body.hs::after{content:"ScholarEdge
 .lvg{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem;margin:.6rem 0 1rem}
 .lv{border:1px solid var(--bd);padding:.8rem 1rem;background:var(--card)}.lv.big{border-top:4px solid var(--ac)}.lv b{font:800 2.3rem/1 system-ui;display:block}.lv span{font-weight:600}.lv small{display:block;color:var(--mut);margin-top:.25rem}.lv i{font-style:normal;font-weight:700;margin-left:.4rem}.lv .up{color:var(--fg)}.lv .dn{color:var(--ac)}
 .lvbar{height:.45rem;background:var(--soft);position:relative;margin:.7rem 0 .3rem}.lvbar u{position:absolute;top:-.3rem;width:.35rem;height:1.05rem;background:var(--ac);text-decoration:none;transform:translateX(-50%)}.lvbar s{position:absolute;top:-.15rem;width:2px;height:.75rem;background:var(--fg)}
+
+/* Exam Guard: the page blurs while it is on guard and shows this message */
+#guard{display:none}body.hs>*:not(#guard){filter:blur(26px) saturate(.6);pointer-events:none;-webkit-user-select:none;user-select:none}
+body.hs #guard{display:block;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(30rem,88vw);padding:1.5rem 1.7rem 1.2rem;background:rgba(255,255,255,.96);color:#111;text-align:center;border-top:6px solid #d71920;box-shadow:0 14px 50px rgba(0,0,0,.4);z-index:300;font-family:system-ui,"Noto Sans","DejaVu Sans",Arial,sans-serif}
+#guard b{display:block;font-size:1.5rem;margin-bottom:.5rem;letter-spacing:.01em}#guard span{display:block;line-height:1.55}#guard small{display:block;margin-top:.9rem;color:#666;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.gb{background:#0b0b0c;color:#fff;padding:.12rem .65rem;font:700 .74rem system-ui;margin-left:.7rem;white-space:nowrap;letter-spacing:.04em;border-left:3px solid #d71920}
+.axbar .gb{background:#f4f4f4;color:#333}

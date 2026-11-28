@@ -6,7 +6,7 @@ var G=[
 ['Practice',[['Questions per subject in a session',{free:'10',pm:'Unlimited',py:'Unlimited'}],['Targeted quizzes on your weak topics',{free:false,pm:true,py:true}],['Every exam, year level and subject',{free:true,pm:true,py:true}]]],
 ['Exams',[['Timed exams',{free:'1 trial exam',pm:'Unlimited',py:'Unlimited'},['1 trial exam','Unlimited']],['ACER-style exam screen with navigator and review',{free:true,pm:true,py:true}],['Every question reviewed with your answers',{free:true,pm:true,py:true}]]],
 ['Progress',[['Tests listed in Progress',{free:'Last 3',pm:'All',py:'All'},['Last 3','All']],['Weakest topics shown',{free:'3',pm:'All',py:'All'},['3','All']],['Working levels (750 means Year 7 and a half)',{free:'Overall only',pm:'Every strand',py:'Every strand'},['Overall only','Every strand']],['Plain-truth feedback after every test',{free:true,pm:true,py:true}]]],
-['Writing and protection',[['Writing tasks',{free:'1 task',pm:'5 tasks',py:'5 tasks'},['1 task','5 tasks']],['Screenshots, copying and printing',{free:'Blocked and watermarked',pm:'Allowed',py:'Allowed'},['Blocked and watermarked','Allowed']]]]];
+['Writing and tools',[['Writing tasks',{free:'1 task',pm:'5 tasks',py:'5 tasks'},['1 task','5 tasks']],['Copying and printing',{free:'Turned off',pm:'Allowed',py:'Allowed'},['Turned off','Allowed']]]]];
 var S={a:'free',b:'pm',same:false};
 function sc(v,rank){if(rank){var i=rank.indexOf(v);return i<0?NaN:i}if(typeof v==='boolean')return v?1:0;if(/unlimited/i.test(v))return Infinity;var m=/-?\d[\d,]*(\.\d+)?/.exec(v);return m?parseFloat(m[0].replace(/,/g,'')):NaN}
 function verdict(f,a,b){var x=f[1][a],y=f[1][b];if(x===y)return'same';var p=sc(x,f[2]),q=sc(y,f[2]);if(isNaN(p)||isNaN(q)||p===q)return'changed';return q>p?'gain':'loss'}
